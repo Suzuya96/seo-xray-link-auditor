@@ -1,0 +1,47 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  width: 340px; padding: 14px;
+  font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #0f172a; color: #e2e8f0; font-size: 13px;
+}
+header { display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px; }
+h1 { font-size: 16px; }
+.sub { color: #64748b; font-size: 11px; }
+
+.actions { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
+.btn {
+  padding: 9px 12px; border: none; border-radius: 8px;
+  font-size: 13px; font-weight: 600; cursor: pointer; color: #fff;
+}
+.btn.primary { background: #2563eb; }
+.btn.warn    { background: #ea580c; }
+.btn.ghost   { background: #1e293b; border: 1px solid #334155; color: #94a3b8; }
+.btn:hover   { filter: brightness(1.15); }
+.btn:disabled { opacity: .5; cursor: wait; }
+.hidden { display: none !important; }
+
+.status { font-size: 12px; color: #93c5fd; background: #1e3a5f66; border: 1px solid #1e3a5f; border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; }
+
+.score-wrap { text-align: center; margin: 6px 0 12px; }
+.score { font-size: 34px; font-weight: 800; }
+.score.good { color: #22c55e; } .score.ok { color: #eab308; } .score.bad { color: #ef4444; }
+.score-label { color: #64748b; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
+
+.results { display: flex; flex-direction: column; gap: 6px; }
+.check {
+  display: flex; align-items: flex-start; gap: 8px;
+  background: #1e293b; border-radius: 8px; padding: 8px 10px;
+  border-left: 3px solid #334155;
+}
+.check.pass { border-left-color: #22c55e; }
+.check.fail { border-left-color: #ef4444; }
+.check.warn { border-left-color: #eab308; }
+.badge { flex-shrink: 0; width: 18px; text-align: center; }
+.check.pass .badge { color: #22c55e; }
+.check.fail .badge { color: #ef4444; }
+.check.warn .badge { color: #eab308; }
+.check .title { font-weight: 600; }
+.check .detail { color: #94a3b8; font-size: 12px; margin-top: 2px; word-break: break-word; }
+.check .detail ul { margin: 4px 0 0 16px; }
+
+#btnCopy { width: 100%; margin-top: 12px; }

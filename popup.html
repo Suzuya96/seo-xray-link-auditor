@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>🔍 SEO X-Ray</h1>
+    <span class="sub">1-click prospect audit</span>
+  </header>
+
+  <div class="actions">
+    <button id="btnAudit" class="btn primary">⚡ Run SEO Audit</button>
+    <button id="btnLinks" class="btn warn">🔗 Highlight Broken Links</button>
+    <button id="btnClear" class="btn ghost hidden">✖ Clear highlights</button>
+  </div>
+
+  <div id="status" class="status hidden"></div>
+  <div id="scoreWrap" class="score-wrap hidden">
+    <div id="score" class="score">–</div>
+    <div class="score-label">on-page score</div>
+  </div>
+
+  <div id="results" class="results"></div>
+
+  <button id="btnCopy" class="btn ghost hidden">📋 Copy audit summary</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
